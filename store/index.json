@@ -1,0 +1,83 @@
+{
+  "format": 1,
+  "name": "PL Suporte",
+  "description": "Plugins do PL Suporte",
+  "plugins": {
+    "suporte": {
+      "name": "PL Suporte",
+      "description": "Segura numa categoria ou canal, escolhe seguir, e assume os tickets sozinho.",
+      "author": "PL Suporte",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://raw.githubusercontent.com/playboy212ee/pl-suporte/main/store/pool/suporte@1.0.0.zip",
+          "sha256": "7e2d9206df9744473f21c291a99897b41f8f16794ade2460c7e0954e804de334",
+          "size": 3469,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "valenced.api.themes": {
+      "name": "Themes API",
+      "description": "Lets theme plugins provide color themes, font packs, icon packs, and emoji packs.",
+      "author": "Valenced",
+      "icon": "PaintPaletteIcon",
+      "channels": {
+        "latest": "1.0.1"
+      },
+      "versions": {
+        "1.0.1": {
+          "url": "https://community.valenced.app/pool/valenced.api.themes@1.0.1.zip",
+          "sha256": "9fe44a0f16635b5eb835c9355ca9a5255addd7e028ea3a963a98a55e469be3ab",
+          "size": 65380,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=352.2"
+            }
+          }
+        }
+      }
+    },
+    "valenced.settings.themes": {
+      "name": "Themes",
+      "description": "Color themes, font packs, icon packs, and emoji packs.",
+      "author": "Valenced",
+      "icon": "PaintPaletteIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/valenced.settings.themes@1.0.0.zip",
+          "sha256": "94e6ca79bc875f3715698d42c12bc7668c87291d25dbffb06a7770a14caae2b4",
+          "size": 9398,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.settings": {},
+            "valenced.api.themes": {
+              "version": ">=1 <2"
+            },
+            "valenced.settings.plugins": {}
+          }
+        }
+      }
+    }
+  }
+}
